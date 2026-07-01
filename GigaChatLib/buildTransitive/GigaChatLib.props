@@ -1,0 +1,11 @@
+<Project>
+  <ItemGroup>
+    <Using Include="Lib.Clients" />
+    <Using Include="Lib.Dtos.Chat" />
+    <Using Include="Lib.Dtos.Chat.Messages" />
+    <Using Include="Lib.Dtos.Files" />
+    <Using Include="Lib.Dtos.Models" />
+    <Using Include="Lib.Enums" />
+    <Using Include="Lib.Extensions" />
+  </ItemGroup>
+</Project>

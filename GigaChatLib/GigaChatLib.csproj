@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	<RootNamespace>GigaChatLib</RootNamespace>  
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<None Include="buildTransitive\GigaChatLib.props" Pack="true" PackagePath="buildTransitive\GigaChatLib.props" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0-preview.5.26302.115" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0-preview.5.26302.115" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.0-preview.5.26302.115" />
+	</ItemGroup>
+	
+</Project>
